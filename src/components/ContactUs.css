@@ -1,0 +1,177 @@
+.contact-us{
+    display: flex;
+    justify-content: center;
+    /* background: orange; */
+    padding: 60px;
+    /* min-height: 60vh; */
+
+}
+.left-side{
+    padding: 15px;
+    padding-top: 50px;
+    width: 50%;
+}
+.left-side .title{
+    font-weight:400;
+    font-size: 3rem;
+     color: orange;
+}
+.left-side p{
+    text-align: left;
+    font-size:large;
+
+}
+.left-side .blur{
+    padding-bottom: 40px;
+}
+.left-side .mini-contact .email{
+    display: flex;
+    flex-direction:row;
+
+    align-items: center;
+    padding-top: 10px;
+}
+.left-side .mini-contact .email .blur{
+    all: unset;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.left-side .mini-contact .phone{
+    display: flex;
+    flex-direction:row;
+
+    align-items: center;
+    padding-top: 10px;
+}
+.left-side .mini-contact .phone .blur{
+    all: unset;
+    padding-left: 20px;
+    text-align: left;
+}
+
+
+.mini-contact, .socials{
+    padding-bottom: 40px;
+}
+.left-side .socials{
+    display: flex;
+    flex-direction: column;
+}
+.left-side .socials .icons{
+    /* width:auto; */
+    display: flex;
+    flex-direction: row;
+    /* width: 20%; */
+    gap: 1rem; 
+    justify-content: flex-start;
+    padding-top: 20px;
+}
+form{
+    /* background: rgba(83, 86, 108, 0.492); */
+    background-color: whitesmoke;
+    color: black;
+    /* max-width: max-content; */
+    width: 50%;
+    padding: 25px 25px 30px;
+    border-radius: 5px;
+    /* box-shadow:  */
+    margin: 20px;
+}
+form h2{
+    font-size: 30px;
+    text-align: center;
+}
+
+form .input-box{
+    margin-top: 20px;
+}
+
+.input-box label{
+    margin-top: 20px;
+    font-weight: 500;
+}
+.input-box .box{
+    margin-top: 10px;
+    position: relative;
+    width: 100%;
+}
+.input-box .box .dropdown{
+    display: block;
+    width: 100%;
+    padding: 7px;
+    border: 0;
+    border-radius: 5px;
+    /* all: unset; */
+    appearance: none;
+
+    background-color: whitesmoke;
+    color: black;
+    font-size: 1rem;
+    
+}
+.input-box .box .icon{
+    /* z-index: 999; */
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    pointer-events: none;
+
+    width: 1.5rem;
+    height: 100%;
+    color: gray;
+}
+.input-box .field{
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    /* border: 2px solid ; */
+    border-radius: 0px;
+    /* padding: .rem; */
+    font-size: 16px;
+    color: rgba(23, 24, 59);
+    /* margin-top: 8px; */
+
+    border: none;
+    border-bottom: solid;
+
+}
+.input-box .field.message{
+    height: 100px;
+    resize: none;
+    margin-top: 10px;
+}
+
+form button{
+    width: 100%;
+    height: 55px;
+    background: orange;
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    cursor:pointer;
+    margin-top: 25px;
+    transition: .5s;
+}
+
+form button:hover{
+    background:lightcoral;
+
+}
+/* For phones */
+@media screen and (max-width: 768px){
+    .contact-us{
+        flex-direction: column;
+    }
+    .left-side{
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+        padding-bottom: 0;
+    }
+    form{
+        width: 100%;
+        margin: 0;
+    }
+}

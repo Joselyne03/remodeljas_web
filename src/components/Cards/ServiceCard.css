@@ -1,0 +1,31 @@
+.service-card{
+    width: 250px;
+    height: 150px;
+
+    background-size:cover;
+    background-position: center;
+
+    display: flex;
+    border-radius: 0.5rem;
+
+
+}
+.card-info{
+    margin-top: auto;
+    margin-bottom: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+    /*  transparent box */
+    background-color: rgba(23, 24, 59, .5);
+
+
+    text-align: left;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+}
+.card-info p{
+    all:unset;
+}
